@@ -1,0 +1,11 @@
+title: Fernfield Labs
+description: Small, privacy-friendly apps from Malaysia.
+url: https://fernfield-labs.github.io
+baseurl: ""
+lang: en
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+exclude:
+  - README.md
